@@ -5,6 +5,23 @@
 
 # Code Styling
 ## General
+### File Structure
+```
+src/
+    index.ts
+    types.d.ts
+    controllers/ (business logic)
+        index.ts
+	userController.ts
+	…
+    models/ (database logic, if necessary)
+	index.ts
+	user.ts
+	…
+    routes/ (connects controller with routes)
+	index.ts
+	userRoutes.ts
+```
 ### Variables
 Todo
 
