@@ -1,19 +1,19 @@
 This page links various resources such as documentation, tutorials, and walkthroughs.
 
-# Resources for Client
-## TailwindCSS
+## Resources for Client
+### TailwindCSS
 * Official documentation [link](https://tailwindcss.com/docs/installation)
 * Quick introduction (in 100 seconds) [link](https://www.youtube.com/watch?v=mr15Xzb1Ook)
 * Project setup and building a website example [link](https://www.youtube.com/watch?v=895lQU-yR5c)
 
-# Resources for Server
-## Prisma
+## Resources for Server
+### Prisma
 * Setting up Prisma v2 [link](https://www.prisma.io/docs/getting-started/setup-prisma/add-to-existing-project/relational-databases-typescript-postgres)
 * Crash course [link](https://www.youtube.com/watch?v=mU8-nKwfw4Y)
 
-# Resources for both Server and Client
-## TypeScript
+## Resources for both Server and Client
+### TypeScript
 * Setting up TypeScript with `tsc` compiler [link](https://www.youtube.com/watch?v=sVYlv78IY8o)
-## Prettier
+### Prettier
 * Pre-commit hook setup tutorial [link](https://www.youtube.com/watch?v=tuzys2b1J70)
 
