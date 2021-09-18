@@ -5,7 +5,7 @@
 
 # Code Styling
 ## General
-### File Structure
+### File Structure (Web Server)
 ```
 src/
     index.ts
