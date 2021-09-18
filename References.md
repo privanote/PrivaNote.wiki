@@ -4,6 +4,9 @@
   <img width="480" src="https://cdn.dribbble.com/users/353885/screenshots/3925476/documentation.png" />
 </p>
 
+<br/>
+<br/>
+
 ## Resources for Client
 ### TailwindCSS
 * Official documentation [link](https://tailwindcss.com/docs/installation)
