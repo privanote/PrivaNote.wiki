@@ -1,4 +1,8 @@
-This page links various resources such as documentation, tutorials, and walkthroughs.
+<p align="center">This page links various resources such as documentation, tutorials, and walkthroughs.<p>
+
+<p align="center">
+  <img width="480" src="https://cdn.dribbble.com/users/353885/screenshots/3925476/documentation.png" />
+</p>
 
 ## Resources for Client
 ### TailwindCSS
