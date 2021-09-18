@@ -1,1 +1,45 @@
-# PrivaNote Style Guide
+# GitHub Styling
+## Branches
+## Commit Messages
+## Issues
+
+# Code Styling
+## General
+### Variables
+Todo
+
+### Exports
+Avoid using [default exports](https://samanthaming.gumlet.io/tidbits/79-module-cheatsheet.jpg.gz) as much as possible. Use normal ES6 exports.
+
+### Index Files
+Use index files to simplify imports.
+
+Example
+```ts
+// errors/index.ts
+import { FieldError } from './FieldError';
+import { FormError } from './FormError';
+import { Error } from './Error';
+
+export { FieldError, FormError, Error };
+```
+```ts
+// account.ts
+import { Account } from '../entities';
+import { FieldError, FormError } from '../errors';
+
+interface AccountResponse {
+    data?: Account;
+    error?: FieldError | FormError;
+}
+```
+Using index files allows for a centralized module of a common theme to export from. You can actually import a function from a directory without specifying which file it is - this is the power of index files.
+
+## React
+### Component Names
+Component names should be pascal case.
+### Hook Names
+Hooks should be in the “hooks” directory. They should be named with the prefix “use”. For example:
+* `useAuth`
+* `useContext`
+* `useState`
