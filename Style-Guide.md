@@ -5,6 +5,8 @@ Branch names should be named after the issue you want to solve. They should be n
 ex. An issue named "Setup Electron" would have a corresponding branch name of `setup-electron`.
 
 ## Commit Messages
+Reference [this blog post](https://chris.beams.io/posts/git-commit/)
+
 ## Issues
 
 # Code Styling
