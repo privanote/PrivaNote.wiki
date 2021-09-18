@@ -1,5 +1,9 @@
 # GitHub Styling
 ## Branches
+Branch names should be named after the issue you want to solve. They should be named using **kebab case**.
+
+ex. An issue named "Setup Electron" would have a corresponding branch name of `setup-electron`.
+
 ## Commit Messages
 ## Issues
 
