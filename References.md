@@ -16,6 +16,7 @@
 ## Resources for Server
 ### Express
 Official API documentation [link](https://expressjs.com/en/4x/api.html)
+
 Cors Official API documentation [link](https://expressjs.com/en/resources/middleware/cors.html)
 ### Prisma
 * Setting up Prisma v2 [link](https://www.prisma.io/docs/getting-started/setup-prisma/add-to-existing-project/relational-databases-typescript-postgres)
