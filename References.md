@@ -12,6 +12,8 @@
 * Official documentation [link](https://tailwindcss.com/docs/installation)
 * Quick introduction (in 100 seconds) [link](https://www.youtube.com/watch?v=mr15Xzb1Ook)
 * Project setup and building a website example [link](https://www.youtube.com/watch?v=895lQU-yR5c)
+* Setting up TailwindCSS with webpack (focus on Tailwind aspect) [link](https://blog.logrocket.com/webpack-from-scratch-for-tailwind-css-with-react/)
+
 
 ## Resources for Server
 ### Express
