@@ -7,6 +7,9 @@
 <br/>
 <br/>
 
+## General Resources
+* Pull Request Etiquette [link](https://hackernoon.com/pull-request-etiquette-20-core-principles-for-handling-prs-as-a-software-developer-a76l3yek)
+
 ## Resources for Client
 ### TailwindCSS
 * Official documentation [link](https://tailwindcss.com/docs/installation)
