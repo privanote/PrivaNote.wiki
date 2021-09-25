@@ -10,6 +10,9 @@
 ## General Resources
 * Pull Request Etiquette [link](https://hackernoon.com/pull-request-etiquette-20-core-principles-for-handling-prs-as-a-software-developer-a76l3yek)
 
+## React
+* Ben Awad's React Tutorial Playlist [link](https://www.youtube.com/watch?v=p6c7QA9ofvI&list=PLN3n1USn4xlntqksY83W3997mmQPrUmqM)
+
 ## Resources for Client
 ### TailwindCSS
 * Official documentation [link](https://tailwindcss.com/docs/installation)
