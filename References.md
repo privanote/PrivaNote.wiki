@@ -37,10 +37,10 @@ Cors Official API documentation [link](https://expressjs.com/en/resources/middle
 * Pre-commit hook setup tutorial [link](https://www.youtube.com/watch?v=tuzys2b1J70)
 
 ## Prevent Merge Conflicts
-Preventing Git merge conflicts
-Whenever it is possible, use a new file in preference to an existing one. ...
-Do not always put your changes at the end of a file. ...
-Do not organise imports. ...
-Do not beautify a code outside of your changes. ...
-Push and pull changes as often as you can.
+* Preventing Git merge conflicts
+* Whenever it is possible, use a new file in preference to an existing one.
+* Do not always put your changes at the end of a file.
+* Do not organize imports.
+* Do not beautify a code outside of your changes.
+* Push and pull changes as often as you can.
 
