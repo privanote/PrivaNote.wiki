@@ -28,6 +28,11 @@ Rules for a great git commit message
 # Code Styling
 This section goes over how one should style their code. It is very important to introduce an agreed upon standard for your team and to use good practices. To work on a team, members need to be able to collaborate and read each other's code. If a team cannot read another's code because of the styling then that team will suffer in productivity. 
 
+This section goes over:
+- file structure
+- naming conventions
+- code organization
+
 ## General
 ### File Structure (Web Server)
 ```
